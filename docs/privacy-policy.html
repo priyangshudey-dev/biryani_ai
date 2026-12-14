@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Biryani AI</title>
+  <style>
+    :root {
+      --bg: #0d0d12;
+      --card: #161522;
+      --border: #27253a;
+      --accent: #f59e0b;
+      --text: #f3f4f6;
+      --muted: #b3b6c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 56px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(145deg, #1b192c, #12111d);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      color: var(--accent);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy — Biryani AI</h1>
+      <div class="meta">
+        Package ID: <code>com.biryaniai.biryani_ai</code> &middot; Developer: Priyangshu Dey &middot; Effective Date: December 2026
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        Biryani AI is an independent mobile AI search and voice assistant designed without user sign-up walls,
+        advertising SDKs, or behavioral analytics trackers. Your history and saved preferences stay encrypted on
+        your own device, while active prompts and searches are transmitted securely to third-party AI and search APIs
+        strictly to generate your requested answers.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li><strong>Search Threads, Notes &amp; History:</strong> Stored locally in AES-256 encrypted Hive databases backed by Android Keystore hardware keys.</li>
+        <li><strong>Optional Profile &amp; Preferences:</strong> Your display name, theme/model selections, and custom instructions remain strictly on-device.</li>
+        <li><strong>Custom API Keys (BYOK):</strong> If entered, API keys stay encrypted in Android Keystore via <code>flutter_secure_storage</code>.</li>
+        <li><strong>Encrypted Backups:</strong> Password-protected <code>.biryani</code> backups are created locally only when initiated by you.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Data Transmitted to Third Parties When Using Features</h2>
+      <p>
+        When you submit a query, attach an image or document, use Live Voice, or generate a payment QR code,
+        only the active input needed to fulfill that request is sent over HTTPS/TLS:
+      </p>
+      <ul>
+        <li><strong>Biryani AI Proxy (Cloudflare Workers):</strong> Stateless HTTPS reverse proxy forwarding API requests without persistent developer account storage or ad profiling.</li>
+        <li><strong>AI Model Providers:</strong> Groq, Google Gemini, Z.ai (GLM Cloud), NVIDIA NIM, OpenRouter, or a user-configured local Ollama server.</li>
+        <li><strong>Web Search Providers:</strong> Tavily, Exa, DuckDuckGo, Wikipedia/Wikimedia, and public RSS news feeds.</li>
+        <li><strong>Voice, Image &amp; Payment Utilities:</strong> Device speech-to-text, on-device TTS (<code>flutter_tts</code>), optional OpenRouter Neural TTS, <code>image.pollinations.ai</code> (only when requesting AI image generation without a custom image endpoint), and <code>api.qrserver.com</code> (only to render UPI QR code images).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>INTERNET:</strong> Required for AI inference, web search, and checking software updates.</li>
+        <li><strong>RECORD_AUDIO:</strong> Used only while actively recording voice input or using Live Voice.</li>
+        <li><strong>USE_BIOMETRIC:</strong> Used only if you enable Biometric App Lock.</li>
+        <li><strong>REQUEST_INSTALL_PACKAGES (Direct GitHub APK builds only):</strong> Used solely when installing a GitHub update manually; omitted from app store builds.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Data Control, Retention &amp; Deletion</h2>
+      <p>
+        You can disable search history saving in <strong>Settings &rarr; Privacy &amp; Storage</strong>, switch to your own API keys
+        or local Ollama, or delete all locally stored chats, notes, keys, and settings permanently at any time via
+        <strong>Settings &rarr; Danger Zone &rarr; Clear All Data</strong>. Uninstalling the app also deletes local app storage.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Children’s Privacy</h2>
+      <p>
+        Biryani AI is not directed at children under 13 (or the minimum age in your jurisdiction) and does not knowingly
+        collect personal data from children.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Contact &amp; Updates</h2>
+      <p>
+        Updates to this policy are published alongside releases at
+        <a href="https://github.com/priyangshudey-dev/biryani_ai">github.com/priyangshudey-dev/biryani_ai</a>.
+        For privacy questions or support requests, please contact Priyangshu Dey via the project repository issues page or the in-app support details.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
